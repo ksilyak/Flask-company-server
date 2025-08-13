@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/manage.css') }}">
+{% endblock %}
+{% block title %}Manage Employees{% endblock %}
+{% block body %}
+
+<div class="main">
+    <h1>Manage Employee Data</h1>
+    <p>Enter the employee's ID to search and edit their information.</p>
+
+    <form method="POST">
+        <label for="id">Employee ID:</label>
+        <input type="text" id="id" name="id" placeholder="Enter employee ID" required>
+        <button type="submit">Search</button>
+    </form>
+</div>
+
+{% endblock %}

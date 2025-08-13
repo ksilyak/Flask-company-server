@@ -1,0 +1,78 @@
+body {
+    background-image: url("../images/mainimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.payment-container {
+    background-color: rgba(0, 0, 0, 0.6); /* затемнение */
+    padding: 40px;
+    border-radius: 15px;
+    width: 1000px;
+    box-sizing: border-box;
+}
+
+.payment-container h1 {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.employee-details,
+.payment-records {
+    margin-bottom: 40px;
+}
+
+.employee-details h2,
+.payment-records h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.employee-details p {
+    font-size: 20px;
+    margin: 8px 0;
+    color: white;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th,
+table td {
+    padding: 14px 20px;
+    text-align: left;
+    font-size: 18px;
+}
+
+table th {
+    background-color: #30799B;
+    color: white;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tr:hover {
+    background-color: #ddd;
+}
+
+table td {
+    color: black;
+}

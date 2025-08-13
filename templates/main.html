@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+{% endblock %}
+{%block title %}
+zkflskdlk
+{% endblock %}
+{% block body %}
+<h1>Welcome back</h1>
+<p>This website is intended exclusively for employees, partners, and authorized affiliates of Aetronix Corporation.
+If you are not affiliated with the company, we kindly ask you to leave this site immediately.</p>
+<p> Please, choose one of the 2 options below:</p>
+<div class="choice">
+    <form action="/pracownik" method="get">
+        <button type="submit">Employees</button>
+    </form>
+    <form action="/pracodawca" method="get">
+        <button type="submit">Managers</button>
+    </form>
+</div>
+{% endblock %}
+
+

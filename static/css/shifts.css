@@ -1,0 +1,88 @@
+body {
+    background-image: url("../images/mainimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding-bottom: 50px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.month-selector {
+    margin-bottom: 30px;
+}
+
+.month-selector label {
+    font-size: 20px;
+    margin-right: 10px;
+    color: white;
+}
+
+.month-selector select {
+    padding: 8px 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #333;
+    cursor: pointer;
+}
+
+.month-selector select:focus {
+    box-shadow: 0 0 5px #30799B;
+}
+
+table {
+    width: 1000px;
+    border-collapse: collapse;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+table td {
+    padding: 14px 10px;
+    vertical-align: top;
+    font-size: 16px;
+    border: 1px solid #30799B;
+    color: white;
+    width: 140px;
+    height: 80px;
+}
+
+table td div:first-child {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+table tr:nth-child(even) {
+    background-color: rgba(48, 121, 155, 0.4);
+}
+
+table tr:hover {
+    background-color: rgba(48, 121, 155, 0.7);
+}
+
+table td div:nth-child(2) {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    min-height: 40px;
+    overflow-wrap: break-word;
+    color: #eef4fb;
+}

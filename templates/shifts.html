@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/shifts.css') }}">
+{% endblock %}
+
+{% block title %}Shifts View{% endblock %}
+
+{% block body %}
+<h1>Shifts</h1>
+
+<div class="month-selector">
+    <form method="GET" action="{{ url_for('shifts') }}">
+        <label for="year">Year:</label>
+        <select name="year" id="year" required>
+            {% for y in years %}
+            <option value="{{ y }}" {% if y == selected_year %}selected{% endif %}>{{ y }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="month">Month:</label>
+        <select name="month" id="month" required>
+            {% for m in range(1, 13) %}
+            <option value="{{ m }}" {% if m == selected_month %}selected{% endif %}>{{ m }}</option>
+            {% endfor %}
+        </select>
+
+        <button type="submit">Load</button>
+    </form>
+</div>
+
+<table class="shifts-table">
+    <tbody>
+        {% set total_days = days_in_month %}
+        {% set rows = (total_days // 7) + (1 if total_days % 7 > 0 else 0) %}
+        {% for row in range(rows) %}
+            <tr>
+            {% for col in range(7) %}
+                {% set day = row * 7 + col + 1 %}
+                {% if day <= total_days %}
+                <td style="vertical-align: top; padding: 5px; width: 110px; height: 60px; border: 1px solid #ccc;">
+                    <div style="font-weight: bold; margin-bottom: 5px;">{{ day }}</div>
+                    <div style="white-space: pre-wrap; word-wrap: break-word; min-height: 40px;">
+                        {{ shifts.get(day, '—') }}
+                    </div>
+                </td>
+                {% else %}
+                <td></td>
+                {% endif %}
+            {% endfor %}
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

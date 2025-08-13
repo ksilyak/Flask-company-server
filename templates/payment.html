@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/payment.css') }}">
+{% endblock %}
+{% block title %}Payment Details{% endblock %}
+
+{% block body %}
+<div class="payment-container">
+    <h1>Payment Information</h1>
+
+    <div class="employee-details">
+        <h2>Employee Payment Account</h2>
+        <p><strong>Name:</strong> {{ user.name }}</p>
+        <p><strong>Employee ID:</strong> {{ user.id }}</p>
+        <p><strong>Bank Account:</strong> {{ user.payment }}</p>
+    </div>
+
+    <div class="payment-records">
+        <h2>Payment History</h2>
+
+        {% if payments %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Period</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Note</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for payment in payments %}
+                <tr>
+                    <td>{{ payment.period }}</td>
+                    <td>{{ payment.amount }}</td>
+                    <td>{{ payment.status }}</td>
+                    <td>{{ payment.note }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        {% else %}
+        <p>No payment records found.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

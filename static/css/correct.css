@@ -1,0 +1,103 @@
+body {
+    background-image: url("../images/mainimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+}
+
+h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.all {
+    display: flex;
+    gap: 100px;
+    padding: 40px;
+    width: 1000px;
+    justify-content: space-between;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+}
+
+.left {
+    width: 250px;
+}
+
+.user-basic h4,
+.user-basic p {
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 5px 0;
+}
+
+.menu-link {
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.menu-link:hover {
+    background-color: #e0e0e0;
+}
+
+.right h2 {
+    color: white;
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.right p {
+    color: white;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+}
+
+.inf-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.inf-block {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: 45%; /* Две плашки в ряд */
+    box-sizing: border-box;
+}
+
+.inf-block h3 {
+    margin: 0;
+    color: #333;
+    font-size: 16px;
+}
+
+.inf-block p {
+    margin: 5px 0 0 0;
+    color: #555;
+    font-size: 15px;
+    word-wrap: break-word;
+}
+
+.left .menu-link:hover{
+    background-color: #30799B;
+    color: white;
+}

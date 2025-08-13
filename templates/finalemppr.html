@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/finalemppr.css') }}">
+{% endblock %}
+{% block title %}
+{% endblock %}
+{% block body %}
+<h1>Your personal account</h1>
+<div class="all">
+    <div class="left">
+        <div class="user-basic">
+            <h4>{{ manager.name }}</h4>
+            <p>{{ manager.email }}</p>
+        </div>
+        <a href="{{ url_for('finalemppr') }}"><div class="menu-link">Personal information</div></a>
+        <a href="{{ url_for('manage') }}"><div class="menu-link">Manage employees</div></a>
+    </div>
+    <div class="right">
+        <h2>Personal information</h2>
+        <p>Manage your personal information</p>
+        <div class="inf-grid">
+            <div class="inf-block">
+                <h3>Personal ID:</h3>
+                <p>{{ manager.id }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Full name:</h3>
+                <p>{{ manager.name }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Birth date:</h3>
+                <p>{{ manager.birth_date }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Gender:</h3>
+                <p>{{ manager.gender }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Contract:</h3>
+                <p>{{ manager.contract }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Position:</h3>
+                <p>{{ manager.position }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Email:</h3>
+                <p>{{ manager.email }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Phone number:</h3>
+                <p>{{ manager.number }}</p>
+            </div>
+            <div class="inf-block">
+                <h3>Department</h3>
+                <p>{{ manager.department }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
